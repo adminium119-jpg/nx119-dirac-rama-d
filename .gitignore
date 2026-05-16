@@ -1,0 +1,7 @@
+*.out
+*.log
+outputs/*
+__pycache__/
+*.pdf
+*.docx
+.DS_Store
